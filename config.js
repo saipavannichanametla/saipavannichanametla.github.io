@@ -1,13 +1,9 @@
 /**
  * ============================================================
- *  PORTFOLIO CONFIGURATION — EDIT THIS FILE TO CUSTOMIZE ALL CONTENT
+ *  PORTFOLIO CONFIGURATION — SAI PAVAN NICHANAMETLA
  * ============================================================
- *  Everything displayed on the website is driven by this single file.
- *  You can even edit it directly on GitHub in your browser:
- *    1. Open this file in your repo
- *    2. Click the pencil (Edit) icon
- *    3. Replace the sample placeholder values with your real details
- *    4. Commit changes — GitHub Pages updates automatically in ~1 minute!
+ *  All personal details, experience, projects, skills, and
+ *  education are driven from this single file.
  */
 
 window.PORTFOLIO_CONFIG = {
@@ -16,155 +12,204 @@ window.PORTFOLIO_CONFIG = {
   shortName: "Sai Pavan",
   initials: "SP",
   role: "Software Engineer",
-  // Rotating focus labels shown beneath the hero headline
   rotatingRoles: [
-    "Cloud & Search Systems",
-    "Backend & Distributed APIs",
-    "C# / .NET Engineering",
-    "High-Impact Product Builds"
+    "C# / .NET Core & Web API",
+    "Azure & Databricks Data Mesh",
+    "Elasticsearch & Azure Search",
+    "DDD & Enterprise Architecture"
   ],
-  heroEyebrow: "Available for new opportunities",
-  heroHeadlineLine1: "Building fast,",
-  heroHeadlineAccent: "reliable software",
-  heroHeadlineLine2: "that scales with purpose.",
+  heroEyebrow: "Open to Software Engineering Opportunities",
+  heroHeadlineLine1: "Building scalable,",
+  heroHeadlineAccent: ".NET & Azure platforms",
+  heroHeadlineLine2: "for enterprise impact.",
   heroSummary:
-    "Passionate software engineer crafting resilient backend systems, search platforms, and modern web experiences. Focused on clean architecture, measurable impact, and shipping products users love.",
-  location: "India • Open to Remote / Hybrid",
-  timezone: "Asia/Kolkata", // IANA timezone for the live clock pill
-  experienceLabel: "Update with your years of exp.",
+    "Software Engineer with 6+ years of experience designing, building, and delivering resilient enterprise solutions using C#, .NET Core, Web API, SQL Server, Azure, Databricks, and search platforms like Elasticsearch & Azure Cognitive Search.",
+  location: "Bangalore, India",
+  timezone: "Asia/Kolkata",
+  experienceLabel: "6+ Years Experience",
   availability: {
     status: "Open to Work",
-    badgeDetail: "Full-time • Senior / Mid-level Roles",
-    workMode: "Remote · Hybrid · Relocation Open",
-    noticePeriod: "Immediate / 30 days (edit)",
-    targetRoles: ["Software Engineer", "Backend Engineer", "Cloud / Search Engineer", "Full-Stack Developer"]
+    badgeDetail: "Software Engineer • .NET / Cloud / Data Platforms",
+    workMode: "Bangalore · Hybrid · Remote Opportunities",
+    noticePeriod: "6+ Yrs Exp.",
+    targetRoles: [
+      "Senior .NET Developer",
+      "Backend Engineer",
+      "Azure / Cloud Engineer",
+      "Data Platform Engineer"
+    ]
   },
 
-  // ── Contact & Social Links (REPLACE WITH YOUR REAL LINKS) ───
-  email: "your.email@example.com",
-  linkedinUrl: "https://www.linkedin.com/in/your-linkedin-handle/",
+  // ── Contact & Social Links ──────────────────────────────────
+  email: "saipavan301903@gmail.com",
+  phone: "+91 8919000911",
+  linkedinUrl: "", // Add your exact LinkedIn profile URL (e.g., "https://www.linkedin.com/in/your-handle/")
   githubUrl: "https://github.com/saipavannichanametla",
-  resumeUrl: "", // Put "assets/resume.pdf" after uploading your PDF, or a Google Drive link
+  resumeUrl: "", // Upload assets/resume.pdf and set "assets/resume.pdf" to enable a download button
   websiteUrl: "https://saipavannichanametla.github.io",
   metaDescription:
-    "Modern software engineering portfolio showcasing cloud search systems, backend APIs, featured GitHub projects, and hiring details.",
+    "Sai Pavan Nichanametla — Software Engineer with 6+ years of experience in C#, .NET Core, Web API, Azure, Databricks, SQL Server, Elasticsearch, Azure Cognitive Search, and Angular.",
 
   // ── About / Bento Highlights ────────────────────────────────
-  aboutTitle: "Engineering with clarity, speed, and ownership.",
+  aboutTitle: "6+ years delivering Microsoft, Cloud & Data solutions.",
   aboutParagraphs: [
-    "Replace this short bio with your story: what kinds of systems you love building, what problems energize you, and what makes you a great teammate for hiring managers to bet on.",
-    "I focus on turning complex technical requirements into maintainable, observable, and user-centered solutions—from search indexing and cloud services to intuitive interfaces."
+    "I'm a Bangalore-based Software Engineer specializing in designing and implementing enterprise-grade applications across healthcare data platforms, product lifecycle search systems, and consumer financial products.",
+    "With strong roots in Domain-Driven Design (DDD), Layered Architecture, and Agile/Scrum & Kanban execution, I collaborate closely with clients, PMs, and cross-functional teams to ship reliable, well-tested software on time."
   ],
-  // Shown in the impact / stats bento card
   stats: [
-    { value: 5, suffix: "+", label: "Public GitHub Repos", note: "Live on GitHub" },
-    { value: 99, suffix: ".9%", label: "Reliability Mindset", note: "Target SLA focus" },
-    { value: 100, suffix: "%", label: "End-to-End Ownership", note: "Design → Deploy" },
-    { value: 24, suffix: "h", label: "Response Time", note: "For recruiters & teams" }
+    { value: 6, suffix: "+", label: "Years Experience", note: "Mphasis & Siemens Healthineers" },
+    { value: 3, suffix: "", label: "Enterprise Platforms", note: "Healthcare, R&D & FinTech" },
+    { value: 2, suffix: "", label: "Search Engines", note: "Elasticsearch & Azure Search" },
+    { value: 8.4, suffix: "", decimals: 1, label: "B.E. CGPA", note: "Saveetha School of Eng." }
   ],
   currentlyExploring: [
-    { title: "AI-Assisted Search & RAG", tag: "Vector + Hybrid" },
-    { title: "Cloud-Native Architecture", tag: "Azure & Containers" },
-    { title: "System Design Patterns", tag: "Scalability" }
+    { title: "Data Analytics & Data Science", tag: "Primary Interest" },
+    { title: "Self-Serve Data Mesh Platforms", tag: "Azure & Databricks" },
+    { title: "Hybrid & Cognitive Search", tag: "Azure AI Search · ES" }
   ],
 
   // ── What I Bring (3 Capability Pillars) ─────────────────────
   capabilities: [
     {
       icon: "layers",
-      title: "Backend & API Systems",
+      title: ".NET Core & DDD Architecture",
       description:
-        "Designing clean, testable services with predictable latency, strong domain modeling, and pragmatic data access patterns."
+        "Building maintainable backend services using C#, .NET Core, ASP.NET Web API, Entity Framework, ABP Framework, and Domain-Driven Design with strong unit test coverage (xUnit, NUnit, Moq)."
     },
     {
       icon: "search",
-      title: "Search & Cloud Platforms",
+      title: "Azure, Databricks & Search",
       description:
-        "Exploring and building discovery experiences with Azure Cognitive Search, Elasticsearch, indexing pipelines, and cloud tooling."
+        "Delivering cloud data platforms on Azure & Databricks alongside standalone search frameworks powered by Elasticsearch, Azure Cognitive Search, and HangFire background jobs."
     },
     {
       icon: "sparkles",
-      title: "Product-Minded Execution",
+      title: "Quality, Security & Agile Delivery",
       description:
-        "Collaborating closely with product and design to ship crisp, accessible experiences with clear metrics and minimal friction."
+        "Driving reliability with retry policies, message queues, WhiteHat Sentinel security fixes, observability (New Relic, LogRocket, Serilog), DevOps CI/CD pipelines, and client-facing Scrum/Kanban delivery."
     }
   ],
 
   // ── Tech Stack (Marquee + Grouped Bento Card) ───────────────
   marqueeSkills: [
     "C#",
-    ".NET",
-    "Azure Search",
+    ".NET Core",
+    "Web API",
+    "Azure",
+    "Databricks",
+    "SQL Server",
     "Elasticsearch",
-    "REST APIs",
-    "SQL",
-    "Git & GitHub",
-    "System Design",
-    "JavaScript",
-    "TypeScript",
-    "Cloud Architecture",
-    "CI/CD",
-    "Data Structures",
-    "Performance Tuning"
+    "Azure Cognitive Search",
+    "Angular",
+    "Entity Framework",
+    "ABP / DDD",
+    "HangFire",
+    "xUnit / NUnit",
+    "New Relic",
+    "Serilog",
+    "LaunchDarkly",
+    "Git & Azure DevOps"
   ],
   skillGroups: [
     {
-      name: "Languages & Core",
-      items: ["C#", "SQL", "JavaScript", "TypeScript", "HTML / CSS"]
+      name: "Microsoft & Backend",
+      items: ["C#", ".NET Core", ".NET Framework", "ASP.NET Web API", "Entity Framework", "MVC", "WCF", "LINQ", "MS SQL Server"]
     },
     {
-      name: "Search & Cloud",
-      items: ["Azure AI Search", "Elasticsearch", "Cloud Services", "RESTful APIs"]
+      name: "Cloud, Data & Search",
+      items: ["Azure", "Databricks", "Data Mesh", "Elasticsearch", "Azure Cognitive Search", "HangFire", "Message Queues"]
     },
     {
-      name: "Tools & Engineering",
-      items: ["Git", "GitHub Actions", "Visual Studio", "Unit Testing", "System Design"]
+      name: "Frontend & Architecture",
+      items: ["Angular", "AngularJS", "HTML", "CSS", "DDD Architecture", "Layered Architecture", "ABP Framework"]
+    },
+    {
+      name: "Testing, Observability & DevOps",
+      items: ["xUnit", "NUnit / Moq", "NSubstitute", "New Relic", "LogRocket", "Serilog", "LaunchDarkly", "WhiteHat Sentinel", "Postman", "SoapUI", "ReSharper", "NuGet", "Git", "TFS", "Azure DevOps"]
     }
   ],
 
-  // ── Experience Timeline (REPLACE WITH YOUR REAL ROLES) ──────
+  // ── Experience Timeline ─────────────────────────────────────
   experience: [
     {
-      period: "20XX — Present",
-      role: "Your Current Role (e.g., Senior Software Engineer)",
-      company: "Company Name — Edit in config.js",
-      location: "City / Remote",
+      period: "2021 — Present",
+      role: ".NET Developer",
+      company: "Siemens Healthineers",
+      location: "Bangalore, India",
       summary:
-        "Highlight the product or platform you own, team scope, and the core engineering challenges you tackle day-to-day.",
+        "Building the teamplay Data Framework (DAF)—a self-service, domain-oriented Data Mesh powering data-driven applications on the teamplay Digital Health Platform.",
       highlights: [
-        "Add a quantified outcome — e.g., reduced API latency by 40% or scaled search throughput across millions of records.",
-        "Describe a key architectural initiative, migration, or cross-functional project you led from RFC to production.",
-        "Mention mentoring, code quality standards, or observability improvements that elevated your team."
+        "Developing core building blocks to store, process, and visualize healthcare data across an enterprise-level modern data platform.",
+        "Collaborating in 2-week Agile/Scrum sprints across analysis, sprint planning, design, development, user story grooming, and client reviews.",
+        "Maintaining high code quality through xUnit unit testing, comprehensive test cases, structured pull request reviews, and stakeholder status reporting."
       ],
-      tags: ["C#", ".NET", "Azure", "System Design"]
+      tags: ["C#", ".NET Core", "Azure", "Databricks", "Angular", "Data Mesh", "xUnit"]
     },
     {
-      period: "20XX — 20XX",
-      role: "Previous Role (e.g., Software Engineer)",
-      company: "Previous Company — Edit in config.js",
-      location: "City / Hybrid",
+      period: "2018 — 2020",
+      role: ".NET Developer",
+      company: "Mphasis",
+      location: "India",
       summary:
-        "Summarize the products you shipped and technologies you mastered in this role.",
+        "Delivered two large-scale enterprise platforms for HP (Pulsar) and Elevate Credit Service LLC (RISE), spanning cloud search architecture, financial credit workflows, and reliability engineering.",
       highlights: [
-        "Built and maintained reliable backend services powering customer-facing workflows.",
-        "Collaborated with QA, product, and DevOps to streamline CI/CD releases and cut defect rates.",
-        "Improved search relevance and query performance for faster user discovery."
+        "HP – Pulsar: Engineered a standalone search framework using Elasticsearch and Azure Cognitive Search with ABP & DDD architecture, plus HangFire background jobs and xUnit/NSubstitute tests (2-week Agile sprints).",
+        "Elevate – RISE: Built and supported a multi-layered credit web & desktop platform (AngularJS, Web API 2.0, WCF, SQL Server, Entity Framework) with automated SQL stored-procedure batch jobs and Message Queue idle-time processing.",
+        "Hardened production resilience by implementing exception retry policies, root-cause bug resolution, WhiteHat Sentinel security fixes, NUnit/Moq tests, and client/manager status reports (4-week Kanban iterations)."
       ],
-      tags: ["Elasticsearch", "SQL", "REST APIs", "Git"]
+      tags: ["C#", ".NET Core", "Azure Search", "Elasticsearch", "WCF", "SQL Server", "HangFire", "Web API"]
     }
   ],
 
-  // ── Featured Projects ───────────────────────────────────────
-  // Existing public repos from github.com/saipavannichanametla are pre-linked!
+  // ── Featured Projects (Enterprise + Public GitHub Repos) ────
   projects: [
     {
-      title: "Azure Search Demo",
-      category: "Cloud & Search",
+      title: "teamplay Data Framework (DAF)",
+      category: "Enterprise",
       featured: true,
       accent: "indigo",
       description:
-        "Hands-on exploration project demonstrating Azure Search concepts, indexing workflows, and fast full-text query integration for cloud applications.",
-      highlights: ["Cloud search integration", "Clean repo structure", "Ready for expansion"],
+        "Self-service enterprise Data Layer on Siemens Healthineers' teamplay Digital Health Platform—designed as a decentralized, domain-oriented Data Mesh enabling teams to store, process, and visualize healthcare data at scale.",
+      highlights: ["Data Mesh architecture", "Azure & Databricks", "Agile 2-week sprints"],
+      stack: ["C#", ".NET Core", "Azure", "Databricks", "Angular", "xUnit"],
+      githubUrl: "",
+      liveUrl: "",
+      status: "Siemens Healthineers"
+    },
+    {
+      title: "HP – Pulsar Search Framework",
+      category: "Cloud & Search",
+      featured: false,
+      accent: "cyan",
+      description:
+        "Standalone search module for HP's Pulsar platform connecting R&D, Marketing, and Supply Chain teams—built with ABP and Domain-Driven Design for scalable product tracking.",
+      highlights: ["Dual search engine design", "HangFire background jobs", "xUnit + NSubstitute"],
+      stack: [".NET Core", "Elasticsearch", "Azure Cognitive Search", "ABP / DDD", "SQL Server 2018", "HangFire"],
+      githubUrl: "",
+      liveUrl: "",
+      status: "Mphasis · HP"
+    },
+    {
+      title: "Elevate – RISE Credit Platform",
+      category: "Enterprise",
+      featured: false,
+      accent: "emerald",
+      description:
+        "Large-scale consumer credit web application and agent desktop support system covering a 5-step loan origination, monitoring, and repayment workflow with layered Web API + WCF architecture.",
+      highlights: ["Message Queue & retry policies", "WhiteHat security fixes", "SQL batch automation"],
+      stack: ["C#", ".NET Framework", "Web API 2.0", "WCF", "AngularJS", "SQL Server", "New Relic"],
+      githubUrl: "",
+      liveUrl: "https://www.risecredit.com",
+      status: "Mphasis · Elevate"
+    },
+    {
+      title: "Azure Search Demo",
+      category: "GitHub Labs",
+      featured: false,
+      accent: "violet",
+      description:
+        "Public GitHub repository exploring Azure Cognitive Search setup, indexing patterns, and full-text query integration for cloud applications.",
+      highlights: ["Public repository", "Search experimentation"],
       stack: ["Azure Search", "Cloud", "Search Indexing"],
       githubUrl: "https://github.com/saipavannichanametla/Azure-Search",
       liveUrl: "",
@@ -172,12 +217,12 @@ window.PORTFOLIO_CONFIG = {
     },
     {
       title: "Elasticsearch Lab",
-      category: "Cloud & Search",
+      category: "GitHub Labs",
       featured: false,
       accent: "cyan",
       description:
-        "Dedicated repository exploring distributed search engine fundamentals, document indexing, and relevance tuning with Elasticsearch.",
-      highlights: ["Full-text discovery", "Query experimentation"],
+        "Hands-on repository experimenting with Elasticsearch fundamentals, indexing workflows, and distributed full-text search capabilities.",
+      highlights: ["Public repository", "Query exploration"],
       stack: ["Elasticsearch", "Search", "Backend"],
       githubUrl: "https://github.com/saipavannichanametla/ElasticSearch",
       liveUrl: "",
@@ -185,64 +230,55 @@ window.PORTFOLIO_CONFIG = {
     },
     {
       title: "GitDemo (.NET / C#)",
-      category: "Engineering",
+      category: "GitHub Labs",
       featured: false,
-      accent: "emerald",
+      accent: "amber",
       description:
-        "C# solution built in Visual Studio showcasing structured project organization, .NET tooling, and collaborative Git branching workflows.",
-      highlights: ["C# solution layout", "Version control workflow"],
+        "C# Visual Studio solution showcasing structured .NET project setup and collaborative Git branching workflows.",
+      highlights: ["C# solution layout", "Git workflow"],
       stack: ["C#", ".NET", "Visual Studio", "Git"],
       githubUrl: "https://github.com/saipavannichanametla/GitDemo",
       liveUrl: "",
       status: "GitHub Repo"
-    },
-    {
-      title: "Algorithmic Problem Solving (HPTest)",
-      category: "Algorithms",
-      featured: false,
-      accent: "violet",
-      description:
-        "Interview preparation repository showcasing problem-solving approach, code clarity, and core algorithmic thinking.",
-      highlights: ["Clean interview solutions", "Core CS fundamentals"],
-      stack: ["Algorithms", "Problem Solving", "Git"],
-      githubUrl: "https://github.com/saipavannichanametla/HPTest",
-      liveUrl: "",
-      status: "GitHub Repo"
-    },
-    {
-      title: "Your Flagship Project Slot",
-      category: "Full-Stack",
-      featured: false,
-      accent: "amber",
-      description:
-        "Swap this slot in config.js with your proudest production system, side project, or open-source contribution with metrics and a live link.",
-      highlights: ["Editable in config.js", "Add live demo URL"],
-      stack: ["Add Your Stack", "Live Demo", "Case Study"],
-      githubUrl: "https://github.com/saipavannichanametla",
-      liveUrl: "",
-      status: "Template Slot"
     }
   ],
 
-  // ── Education & Certifications (REPLACE WITH YOUR REAL INFO) ─
+  // ── Education & Academic Background ─────────────────────────
   education: [
     {
-      degree: "Bachelor's / Master's Degree in Computer Science (Edit)",
-      institution: "University / Institute Name",
-      period: "20XX — 20XX",
-      detail: "Add honors, GPA, thesis, or relevant coursework."
+      degree: "Bachelor of Engineering (B.E.) — Electronics & Communications",
+      institution: "Saveetha School of Engineering, Chennai, Tamil Nadu",
+      period: "2017",
+      detail: "Graduated with 8.4 CGPA"
+    },
+    {
+      degree: "12th — Higher Secondary (Intermediate)",
+      institution: "Board of Intermediate Education, Andhra Pradesh",
+      period: "Intermediate",
+      detail: ""
+    },
+    {
+      degree: "10th — Secondary School Certificate",
+      institution: "Board of Secondary Education, Andhra Pradesh",
+      period: "SSC",
+      detail: ""
     }
   ],
   certifications: [
     {
-      title: "Add Certification (e.g., Azure Fundamentals / Developer)",
-      issuer: "Issuing Organization",
-      year: "20XX"
+      title: "Domain-Driven Design (DDD) & ABP Architecture",
+      issuer: "Production Experience — HP Pulsar & Enterprise .NET",
+      year: "Applied"
     },
     {
-      title: "Add Another Credential or Award",
-      issuer: "Issuing Organization",
-      year: "20XX"
+      title: "Agile (Scrum, Sprint Planning) & Kanban Delivery",
+      issuer: "Siemens Healthineers & Mphasis",
+      year: "6+ Years"
+    },
+    {
+      title: "Focus Areas: Data Analytics & Data Science",
+      issuer: "Continuous Learning & Career Interest",
+      year: "Ongoing"
     }
   ]
 };
