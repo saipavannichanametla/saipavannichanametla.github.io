@@ -262,12 +262,22 @@
     const list = (cfg.projects || []).filter((p) => category === "All" || p.category === category);
     $("#projectsGrid").innerHTML = list
       .map((p) => {
-        const initials = (p.title || "PR")
+        const cleanWords = (p.title || "PR")
+          .replace(/[^a-zA-Z0-9\s]/g, " ")
+          .trim()
           .split(/\s+/)
-          .slice(0, 2)
-          .map((w) => w[0])
-          .join("")
-          .toUpperCase();
+          .filter(Boolean);
+        let initials = "PR";
+        if (cleanWords.length >= 2 && cleanWords[0].length > 1) {
+          initials = (cleanWords[0][0] + cleanWords[1][0]).toUpperCase();
+        } else if (cleanWords.length >= 1) {
+          const caps = cleanWords[0].match(/[A-Z]/g);
+          initials = (caps && caps.length >= 2 ? caps.slice(0, 2).join("") : cleanWords[0].slice(0, 2)).toUpperCase();
+        }
+        // Better monogram for CamelCase titles like "GitDemo (.NET / C#)"
+        if (cleanWords[0] && /^[A-Z][a-z]+[A-Z]/.test(cleanWords[0])) {
+          initials = cleanWords[0].match(/[A-Z]/g).slice(0, 2).join("");
+        }
         const isFeatured = p.featured && category === "All";
         return `
         <article class="bento-card project-card spotlight ${isFeatured ? "is-featured" : ""}">
