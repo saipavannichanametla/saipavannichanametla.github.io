@@ -1,41 +1,43 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sai Pavan Nichanametla — Software Engineer | Portfolio</title>
-  <meta name="description" content="Sai Pavan Nichanametla — Software Engineer with 6+ years of experience in C#, .NET Core, Web API, Azure, Databricks, SQL Server, Elasticsearch, Azure Cognitive Search, and Angular." />
+  <title>Sai Pavan Nichanametla — Software Engineer (.NET · Azure · Databricks)</title>
+  <meta name="description" content="Sai Pavan Nichanametla — Software Engineer with 8+ years of experience in C#, .NET Core, Azure, Databricks Data Mesh data products, SQL Server, Elasticsearch, Azure Cognitive Search, and Angular." />
   <meta name="author" content="Sai Pavan Nichanametla" />
-  <meta name="theme-color" content="#07080d" />
+  <meta name="theme-color" content="#ffffff" id="themeColorMeta" />
 
   <!-- LinkedIn / Open Graph Preview -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://saipavannichanametla.github.io/" />
-  <meta property="og:title" content="Sai Pavan Nichanametla — Software Engineer (.NET · Azure · Databricks)" />
-  <meta property="og:description" content="6+ years building scalable .NET Core, Azure, Databricks, and search platforms at Siemens Healthineers & Mphasis." />
+  <meta property="og:title" content="Sai Pavan Nichanametla — Software Engineer | 8+ Years Exp." />
+  <meta property="og:description" content="8+ years building scalable .NET Core, Azure, Databricks Data Mesh data products, and search platforms at Siemens Healthineers & Mphasis." />
   <meta property="og:image" content="https://saipavannichanametla.github.io/assets/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
 
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Sai Pavan Nichanametla — Software Engineer (.NET · Azure · Databricks)" />
-  <meta name="twitter:description" content="6+ years building scalable .NET Core, Azure, Databricks, and search platforms at Siemens Healthineers & Mphasis." />
+  <meta name="twitter:title" content="Sai Pavan Nichanametla — Software Engineer | 8+ Years Exp." />
+  <meta name="twitter:description" content="8+ years building scalable .NET Core, Azure, Databricks Data Mesh data products, and search platforms." />
   <meta name="twitter:image" content="https://saipavannichanametla.github.io/assets/og-image.png" />
 
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="styles.css" />
   <script>
-    // Apply saved theme before paint to prevent flash
+    // Apply saved theme before paint; default is crisp Light (80% white / 20% yellow)
     (function () {
       try {
         var saved = localStorage.getItem("portfolio-theme");
-        var theme = saved || "dark";
+        var theme = saved === "dark" ? "dark" : "light";
         document.documentElement.setAttribute("data-theme", theme);
+        var meta = document.getElementById("themeColorMeta");
+        if (meta) meta.setAttribute("content", theme === "dark" ? "#0d0d0b" : "#ffffff");
       } catch (e) {}
     })();
   </script>
@@ -43,49 +45,42 @@
 <body>
   <a href="#main" class="skip-link">Skip to content</a>
 
-  <!-- Ambient background layers -->
-  <div class="bg-canvas" aria-hidden="true">
-    <div class="bg-grid"></div>
-    <div class="aurora aurora-1"></div>
-    <div class="aurora aurora-2"></div>
-    <div class="aurora aurora-3"></div>
-    <div class="bg-noise"></div>
-  </div>
-
   <!-- Top scroll progress rail -->
   <div class="scroll-progress" aria-hidden="true">
     <div class="scroll-progress-bar" id="scrollProgressBar"></div>
   </div>
 
-  <!-- Floating Glass Navbar -->
+  <!-- Fixed Left Social Rail (desktop) -->
+  <aside class="social-rail" aria-label="Quick social links" id="socialRail"></aside>
+
+  <!-- Sticky Frosted Pill Navbar -->
   <header class="navbar-wrap" id="navbar">
     <nav class="navbar" aria-label="Primary navigation">
       <a href="#top" class="brand" aria-label="Home">
-        <span class="brand-mark" id="brandInitials">SP</span>
-        <span class="brand-name" id="brandName">Sai Pavan</span>
+        <span class="brand-name" id="brandName">Sai Pavan</span><span class="brand-dot" aria-hidden="true">.</span>
       </a>
 
       <ul class="nav-links" id="navLinks">
         <li><a href="#about">About</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#skills">Skills</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#projects">Projects</a></li>
-        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
       </ul>
 
       <div class="nav-actions">
         <button class="icon-btn cmd-trigger" id="cmdTrigger" type="button" aria-label="Open command palette (Ctrl+K)" title="Quick search (⌘K / Ctrl+K)">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
           <span class="kbd-hint">⌘K</span>
         </button>
 
-        <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Toggle color theme" title="Toggle light/dark mode">
-          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Toggle light or dark mode" title="Toggle light / dark mode">
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
         </button>
 
-        <button class="btn btn-sm btn-primary nav-cta" type="button" data-open-contact>
-          <span>Hire Me</span>
-        </button>
+        <a class="btn btn-sm btn-yellow nav-cta" href="#contact">Hire Me</a>
 
         <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Toggle menu" aria-expanded="false">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -93,304 +88,351 @@
       </div>
     </nav>
 
-    <!-- Mobile dropdown drawer -->
     <div class="mobile-drawer" id="mobileDrawer" hidden>
       <a href="#about">About</a>
+      <a href="#process">Process</a>
+      <a href="#skills">Skills</a>
       <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
       <a href="#education">Education</a>
-      <button class="btn btn-primary w-full" type="button" data-open-contact>Get in Touch</button>
+      <a href="#contact" class="btn btn-yellow w-full">Hire Me</a>
     </div>
   </header>
 
   <main id="main">
-    <!-- ── HERO ────────────────────────────────────────────── -->
-    <section class="hero container" id="top">
-      <div class="hero-top-pills reveal">
-        <span class="status-pill">
-          <span class="pulse-dot" aria-hidden="true"></span>
-          <span id="heroEyebrow">Available for new opportunities</span>
-        </span>
-        <span class="meta-pill" id="liveClockPill" aria-label="Local time">
-          <span class="clock-dot" aria-hidden="true"></span>
-          <span id="liveClock">--:--</span>
-        </span>
-      </div>
-
-      <h1 class="hero-title reveal">
-        <span id="heroHeadlineLine1">Building fast,</span>
-        <span class="text-gradient" id="heroHeadlineAccent">reliable software</span>
-        <br />
-        <span id="heroHeadlineLine2">that scales with purpose.</span>
-      </h1>
-
-      <div class="hero-role-row reveal">
-        <span class="role-static" id="heroRole">Software Engineer</span>
-        <span class="role-sep" aria-hidden="true">/</span>
-        <span class="role-rotating-wrap">
-          <span class="role-rotating" id="rotatingRole">Cloud &amp; Search Systems</span>
-        </span>
-      </div>
-
-      <p class="hero-summary reveal" id="heroSummary">
-        Passionate software engineer crafting resilient backend systems, search platforms, and modern web experiences. Focused on clean architecture, measurable impact, and shipping products users love.
-      </p>
-
-      <div class="hero-ctas reveal">
-        <button class="btn btn-primary btn-lg" type="button" data-open-contact>
-          <span>Let's Connect</span>
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-        </button>
-
-        <a class="btn btn-secondary btn-lg" href="#projects">
-          <span>View Projects</span>
-        </a>
-
-        <button class="btn btn-ghost btn-lg" type="button" id="heroCopyEmail" title="Copy email address">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
-          <span>Copy Email</span>
-        </button>
-      </div>
-
-      <div class="hero-socials reveal" id="heroSocials">
-        <!-- Populated by app.js -->
-      </div>
-
-      <!-- Subtle scroll indicator -->
-      <div class="scroll-hint" aria-hidden="true">
-        <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
-        <span class="scroll-label">Scroll to explore</span>
-      </div>
-    </section>
-
-    <!-- ── BENTO SHOWCASE ──────────────────────────────────── -->
-    <section class="section container" id="about">
-      <div class="section-head reveal">
-        <span class="section-kicker">01 / Snapshot</span>
-        <h2 class="section-title">A quick look at what I bring.</h2>
-      </div>
-
-      <div class="bento-grid">
-        <!-- Card 1: About & Philosophy (span 7) -->
-        <article class="bento-card bento-about spotlight span-7 reveal">
-          <div class="card-badge">About Me</div>
-          <h3 class="bento-heading" id="aboutTitle">Engineering with clarity, speed, and ownership.</h3>
-          <div class="bento-prose" id="aboutParagraphs"></div>
-          <div class="bento-footer-meta">
-            <span class="inline-chip" id="aboutLocation">India • Open to Remote / Hybrid</span>
-            <span class="inline-chip inline-chip-accent" id="aboutExp">Update with your years of exp.</span>
-          </div>
-        </article>
-
-        <!-- Card 2: Hiring Availability (span 5) -->
-        <article class="bento-card bento-availability spotlight span-5 reveal">
-          <div class="availability-header">
-            <span class="status-pill status-pill-sm">
+    <!-- ── HERO (Editorial Split with Anime Portrait) ──────── -->
+    <section class="hero-section grid-surface" id="top">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal is-visible">
+          <div class="hero-pills">
+            <span class="status-pill">
               <span class="pulse-dot" aria-hidden="true"></span>
-              <span id="availStatus">Open to Work</span>
+              <span id="heroEyebrow">Open to Opportunities · 8+ Yrs Exp.</span>
             </span>
-            <span class="mono-tag" id="availNotice">Notice</span>
+            <span class="mono-pill" id="liveClockPill">
+              <span id="liveClock">--:-- · Kolkata</span>
+            </span>
           </div>
-          <h3 class="bento-subhead" id="availBadgeDetail">Full-time • Senior / Mid-level Roles</h3>
-          <p class="bento-muted" id="availWorkMode">Remote · Hybrid · Relocation Open</p>
-          <div class="target-roles" id="targetRoles"></div>
-          <button class="btn btn-secondary w-full mt-auto" type="button" data-open-contact>
-            <span>Discuss a Role</span>
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
-          </button>
-        </article>
 
-        <!-- Card 3: Impact Metrics (span 5) -->
-        <article class="bento-card bento-stats spotlight span-5 reveal">
-          <div class="card-badge">Signals &amp; Focus</div>
+          <h1 class="hero-title">
+            <span class="hero-greeting" id="heroGreeting">Hi, I'm Sai Pavan,</span>
+            <span class="hero-stroke" id="heroRoleStroke">Software Engineer</span>
+            <span class="hero-highlight-line">
+              <mark class="yellow-mark" id="heroHeadlineHighlight">.NET, Azure &amp; Databricks</mark>
+            </span>
+          </h1>
+
+          <div class="hero-role-row">
+            <span class="mono-label">FOCUS //</span>
+            <span class="role-rotating" id="rotatingRole">.NET Core, Azure &amp; Web API</span>
+          </div>
+
+          <p class="hero-summary" id="heroSummary">
+            Software Engineer with 8+ years of experience building scalable enterprise platforms, .NET Core APIs, and domain-oriented Data Products using Databricks &amp; Data Mesh on Azure.
+          </p>
+
+          <div class="hero-ctas">
+            <a class="btn btn-yellow btn-lg" href="#projects">
+              <span>View Work</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a class="btn btn-outline btn-lg" href="#contact">Contact Me</a>
+            <button class="btn btn-ghost btn-lg" type="button" id="heroCopyEmail">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+              <span>Copy Email</span>
+            </button>
+            <a class="btn btn-ghost btn-lg" id="heroResumeBtn" href="#" target="_blank" rel="noopener noreferrer" hidden>Download Resume</a>
+          </div>
+
+          <div class="hero-socials" id="heroSocials"></div>
+        </div>
+
+        <!-- Anime Avatar Showcase -->
+        <div class="hero-visual reveal is-visible">
+          <div class="avatar-stage">
+            <div class="avatar-backdrop-card" aria-hidden="true"></div>
+            <span class="sparkle sparkle-1" aria-hidden="true">✦</span>
+            <span class="sparkle sparkle-2" aria-hidden="true">✦</span>
+            <figure class="avatar-frame">
+              <img id="heroAvatarImg" src="assets/anime-avatar.jpg" alt="Anime-style portrait of Sai Pavan Nichanametla" loading="eager" />
+            </figure>
+            <div class="float-badge float-badge-top">
+              <span class="float-dot" aria-hidden="true"></span>
+              <span>8+ YRS EXP</span>
+            </div>
+            <div class="float-badge float-badge-bottom">
+              <span class="mono-micro">ARCHITECTURE</span>
+              <strong>Databricks · Data Mesh</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-down-cue" aria-label="Scroll to About section">
+        <span class="scroll-arrow">↓</span>
+        <span class="mono-micro">Scroll to explore</span>
+      </a>
+    </section>
+
+    <!-- ── ABOUT (Hanging Lanyard ID Badge + Narrative + Stats) ── -->
+    <section class="section surface-soft" id="about">
+      <div class="container about-grid">
+        <!-- Hanging ID Badge Card -->
+        <div class="lanyard-col reveal">
+          <div class="lanyard-assembly">
+            <div class="lanyard-strap" aria-hidden="true">
+              <span class="strap-text">PORTFOLIO · 2026</span>
+            </div>
+            <div class="lanyard-clip" aria-hidden="true"></div>
+            <div class="id-card">
+              <div class="id-card-slot" aria-hidden="true"></div>
+              <span class="id-sparkle" aria-hidden="true">✦</span>
+              <div class="id-card-top">
+                <span class="mono-micro" id="idBadgeOrg">SIEMENS HEALTHINEERS</span>
+                <span class="id-pill">VERIFIED</span>
+              </div>
+              <div class="id-photo-wrap">
+                <img id="aboutAvatarImg" src="assets/anime-avatar.jpg" alt="Illustrated ID badge portrait of Sai Pavan Nichanametla" />
+              </div>
+              <div class="id-meta">
+                <div class="id-name" id="idBadgeName">Sai Pavan Nichanametla</div>
+                <div class="id-role" id="idBadgeRole">Senior Software Engineer</div>
+              </div>
+              <div class="id-card-bottom">
+                <div>
+                  <div class="mono-micro">LOCATION</div>
+                  <div class="id-small" id="idBadgeLocation">Bangalore, India</div>
+                </div>
+                <div class="id-barcode-wrap" aria-hidden="true">
+                  <div class="id-barcode"></div>
+                  <div class="mono-micro" id="idBadgeCode">SP-2026-IN</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bio + Focus + Animated Stats -->
+        <div class="about-copy reveal">
+          <span class="eyebrow-pill">01 / About Me</span>
+          <h2 class="section-title" id="aboutTitle">8+ years bridging enterprise .NET &amp; modern Data Mesh platforms.</h2>
+          <div class="about-prose" id="aboutParagraphs"></div>
+          <div class="domain-chips" id="aboutHighlights"></div>
+
           <div class="stats-grid" id="statsGrid"></div>
-        </article>
-
-        <!-- Card 4: Currently Exploring (span 4) -->
-        <article class="bento-card bento-exploring spotlight span-4 reveal">
-          <div class="card-badge">Currently Exploring</div>
-          <div class="explore-list" id="exploreList"></div>
-        </article>
-
-        <!-- Card 5: Quick Connect / Social Bento (span 3) -->
-        <article class="bento-card bento-connect spotlight span-3 reveal">
-          <div class="card-badge">Connect</div>
-          <div class="quick-links" id="quickLinks"></div>
-          <div class="cmd-promo">
-            <span>Tip: Press</span>
-            <kbd>⌘K</kbd>
-            <span>to jump anywhere</span>
-          </div>
-        </article>
+        </div>
       </div>
     </section>
 
-    <!-- ── INFINITE TECH MARQUEE ───────────────────────────── -->
+    <!-- Wave Divider: Soft → White/Base -->
+    <div class="wave-divider wave-to-yellow" aria-hidden="true">
+      <svg viewBox="0 0 1440 72" preserveAspectRatio="none"><path d="M0,40 C240,78 480,2 720,38 C960,74 1200,12 1440,42 L1440,72 L0,72 Z"/></svg>
+    </div>
+
+    <!-- ── ENGINEERING PRINCIPLES (Yellow Band + Pinboard Flow) ── -->
+    <section class="section section-yellow-tint grid-surface-yellow" id="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow-pill pill-ink">02 / Engineering Principles</span>
+          <h2 class="section-title" id="principlesTitle">How I design reliable Data Products &amp; APIs.</h2>
+          <p class="section-sub" id="principlesSubtitle"></p>
+        </div>
+
+        <div class="pinboard-wrap reveal">
+          <!-- Decorative dashed SVG arrow connecting the 4 pinned cards (desktop) -->
+          <svg class="pinboard-path" viewBox="0 0 1120 180" fill="none" aria-hidden="true" preserveAspectRatio="none">
+            <path d="M 100 95 C 220 20, 320 155, 420 88 C 520 20, 620 150, 720 85 C 830 20, 920 145, 1020 80" stroke="currentColor" stroke-width="2.2" stroke-dasharray="8 8" stroke-linecap="round"/>
+            <polygon points="1032,74 1016,74 1022,89" fill="currentColor"/>
+          </svg>
+          <div class="pinboard-grid" id="pinboardGrid"></div>
+        </div>
+        <div class="pinboard-foot reveal">
+          <span class="serif-note">→ Governed, self-serve Data Mesh delivery!</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wave Divider: Yellow → Base -->
+    <div class="wave-divider wave-from-yellow" aria-hidden="true">
+      <svg viewBox="0 0 1440 72" preserveAspectRatio="none"><path d="M0,28 C260,72 520,0 780,38 C1020,72 1240,14 1440,34 L1440,72 L0,72 Z"/></svg>
+    </div>
+
+    <!-- ── CORE SPECIALIZATIONS (2×2 Domain Matrix) ────────── -->
+    <section class="section" id="specializations">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow-pill">03 / Specializations</span>
+          <h2 class="section-title">Architectural domains I deliver in.</h2>
+        </div>
+        <div class="spec-grid" id="specGrid"></div>
+      </div>
+    </section>
+
+    <!-- Infinite Tech Marquee -->
     <section class="marquee-section" aria-label="Core technologies">
       <div class="marquee-track" id="marqueeTrack"></div>
     </section>
 
-    <!-- ── CAPABILITIES ────────────────────────────────────── -->
-    <section class="section container" id="skills">
-      <div class="section-head reveal">
-        <span class="section-kicker">02 / Capabilities</span>
-        <h2 class="section-title">How I create engineering impact.</h2>
+    <!-- ── TECHNICAL STACK (2×2 Cards with Yellow Progress Bars) ── -->
+    <section class="section surface-soft grid-surface" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow-pill">04 / Technical Stack</span>
+          <h2 class="section-title">Tools, platforms &amp; engineering depth.</h2>
+        </div>
+        <div class="skill-groups-grid" id="skillGroups"></div>
       </div>
+    </section>
 
-      <div class="capabilities-grid" id="capabilitiesGrid"></div>
+    <!-- ── WORK EXPERIENCE ─────────────────────────────────── -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow-pill">05 / Work Experience</span>
+          <h2 class="section-title">8+ years shipping enterprise software.</h2>
+          <p class="section-sub">Spanning Databricks Data Mesh platforms, cloud search frameworks, and consumer financial systems.</p>
+        </div>
+        <div class="exp-grid" id="experienceList"></div>
+      </div>
+    </section>
 
-      <div class="skills-bento bento-card spotlight reveal" id="skillsMatrix">
-        <div class="skills-bento-head">
+    <!-- ── FEATURED PROJECTS (Numbered Case Studies) ───────── -->
+    <section class="section surface-soft grid-surface" id="projects">
+      <div class="container">
+        <div class="section-head section-head-row reveal">
           <div>
-            <div class="card-badge">Technical Stack</div>
-            <h3 class="bento-subhead">Tools &amp; technologies I work with</h3>
+            <span class="eyebrow-pill">06 / Featured Projects</span>
+            <h2 class="section-title">Case studies &amp; public GitHub labs.</h2>
           </div>
-          <span class="mono-tag">Core Competencies</span>
+          <div class="filter-bar" id="projectFilters" role="tablist" aria-label="Filter projects by category"></div>
         </div>
-        <div class="skill-groups" id="skillGroups"></div>
-      </div>
-    </section>
-
-    <!-- ── EXPERIENCE TIMELINE ─────────────────────────────── -->
-    <section class="section container" id="experience">
-      <div class="section-head reveal">
-        <span class="section-kicker">03 / Experience</span>
-        <h2 class="section-title">Career journey &amp; impact.</h2>
-        <p class="section-sub">6+ years building enterprise healthcare, product search, and consumer credit platforms.</p>
-      </div>
-
-      <div class="timeline" id="experienceTimeline"></div>
-    </section>
-
-    <!-- ── FEATURED PROJECTS ───────────────────────────────── -->
-    <section class="section container" id="projects">
-      <div class="section-head section-head-row reveal">
-        <div>
-          <span class="section-kicker">04 / Selected Work</span>
-          <h2 class="section-title">Featured projects &amp; labs.</h2>
-        </div>
-        <div class="filter-bar" id="projectFilters" role="tablist" aria-label="Filter projects by category"></div>
-      </div>
-
-      <div class="projects-grid" id="projectsGrid"></div>
-    </section>
-
-    <!-- ── EDUCATION & CERTIFICATIONS ──────────────────────── -->
-    <section class="section container" id="education">
-      <div class="section-head reveal">
-        <span class="section-kicker">05 / Credentials</span>
-        <h2 class="section-title">Education &amp; certifications.</h2>
-      </div>
-
-      <div class="creds-grid">
-        <article class="bento-card spotlight reveal">
-          <div class="card-badge">Education</div>
-          <div class="cred-list" id="educationList"></div>
-        </article>
-        <article class="bento-card spotlight reveal">
-          <div class="card-badge">Highlights &amp; Focus Areas</div>
-          <div class="cred-list" id="certificationList"></div>
-        </article>
-      </div>
-    </section>
-
-    <!-- ── HIRING CTA BAND ─────────────────────────────────── -->
-    <section class="section container" id="contact">
-      <div class="cta-band spotlight reveal">
-        <div class="cta-glow" aria-hidden="true"></div>
-        <span class="status-pill status-pill-sm">
-          <span class="pulse-dot" aria-hidden="true"></span>
-          <span>Let's build together</span>
-        </span>
-        <h2 class="cta-title">Looking for an engineer who cares about the craft?</h2>
-        <p class="cta-desc">
-          Whether you're hiring for a full-time engineering role, building something ambitious from zero to one, or just want to say hello—my inbox is open.
-        </p>
-        <div class="cta-buttons">
-          <button class="btn btn-primary btn-lg" type="button" data-open-contact>
-            <span>Send a Message</span>
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-          </button>
-          <button class="btn btn-secondary btn-lg" type="button" id="ctaCopyEmail">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
-            <span id="ctaEmailText">Copy Email</span>
-          </button>
-          <a class="btn btn-ghost btn-lg" id="ctaLinkedIn" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
-            <span>LinkedIn Profile</span>
+        <div class="projects-grid" id="projectsGrid"></div>
+        <div class="projects-more reveal">
+          <a class="btn btn-outline" id="exploreAllReposBtn" href="https://github.com/saipavannichanametla" target="_blank" rel="noopener noreferrer">
+            <span>Explore All GitHub Repositories</span>
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
           </a>
         </div>
       </div>
     </section>
+
+    <!-- ── EDUCATION & FOCUS AREAS ─────────────────────────── -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow-pill">07 / Credentials</span>
+          <h2 class="section-title">Education &amp; continuous growth.</h2>
+        </div>
+        <div class="creds-grid">
+          <article class="card reveal">
+            <div class="card-kicker">Academic Foundation</div>
+            <div class="cred-list" id="educationList"></div>
+          </article>
+          <article class="card reveal">
+            <div class="card-kicker">Highlights &amp; Focus Areas</div>
+            <div class="cred-list" id="certificationList"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CONTACT (Overlapping Giant Wordmark + Yellow Card) ── -->
+    <section class="section contact-band grid-surface" id="contact">
+      <div class="container contact-stage reveal">
+        <div class="contact-watermark" aria-hidden="true">CONTACT</div>
+        <div class="contact-card">
+          <div class="contact-card-head">
+            <span class="eyebrow-pill pill-ink">Let's Connect</span>
+            <h2 class="contact-title">Ready to build something impactful together?</h2>
+            <p class="contact-sub">
+              Hiring for Senior .NET, Azure, or Databricks Data Mesh roles? Drop a note—I typically respond within 24 hours.
+            </p>
+          </div>
+
+          <form id="contactForm" class="contact-form">
+            <div class="form-grid-2">
+              <div class="form-field">
+                <label for="senderName">Your Name</label>
+                <input id="senderName" type="text" placeholder="Alex Rivera" required />
+              </div>
+              <div class="form-field">
+                <label for="senderCompany">Company / Role</label>
+                <input id="senderCompany" type="text" placeholder="Acme Corp — Engineering Manager" />
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="senderMessage">Message</label>
+              <textarea id="senderMessage" rows="3" placeholder="Hi Sai Pavan, I came across your portfolio on LinkedIn and would love to discuss an opportunity..." required></textarea>
+            </div>
+            <div class="contact-actions">
+              <button type="submit" class="btn btn-ink btn-lg">
+                <span>Open Email Draft</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="m22 2-7 20-4-9-9-4Z"/></svg>
+              </button>
+              <button type="button" class="btn btn-light-solid btn-lg" id="contactCopyMsg">Copy Message</button>
+            </div>
+          </form>
+
+          <div class="contact-direct">
+            <button type="button" class="direct-pill" id="ctaCopyEmail">
+              <span>DIRECT EMAIL</span>
+              <strong id="ctaEmailText">saipavan301903@gmail.com</strong>
+            </button>
+            <a class="direct-pill" id="ctaPhoneLink" href="tel:+918919000911">
+              <span>PHONE</span>
+              <strong id="ctaPhoneText">+91 8919000911</strong>
+            </a>
+            <a class="direct-pill" id="ctaLinkedIn" href="#" target="_blank" rel="noopener noreferrer" hidden>
+              <span>LINKEDIN</span>
+              <strong>Connect ↗</strong>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <!-- ── FOOTER ──────────────────────────────────────────────── -->
-  <footer class="footer container">
-    <div class="footer-inner">
-      <div class="footer-left">
-        <span class="brand-mark brand-mark-sm" id="footerInitials">SP</span>
-        <span id="footerCopyright">© 2026 Sai Pavan Nichanametla. Built for speed &amp; clarity.</span>
+  <!-- ── FOOTER (3-Col Mono Summary + Oversized Wordmark) ──── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-meta-grid">
+        <div>
+          <div class="mono-micro">ROLE &amp; STACK</div>
+          <p class="footer-mono">Software Engineer<br />C# · .NET Core · Azure · Databricks<br />Data Mesh &amp; Search Platforms</p>
+        </div>
+        <div class="footer-meta-center">
+          <div class="mono-micro">CREDENTIALS</div>
+          <p class="footer-mono">B.E. ECE (8.4 CGPA) · 8+ Years Exp.<br /><a href="#projects" class="footer-link">View Selected Work →</a></p>
+        </div>
+        <div class="footer-meta-right">
+          <div class="mono-micro">AVAILABILITY</div>
+          <p class="footer-mono">Open to opportunities<br />Bangalore, India · 2026</p>
+        </div>
       </div>
-      <div class="footer-right">
-        <a href="#top">Back to top ↑</a>
-        <a id="footerRepo" href="https://github.com/saipavannichanametla/saipavannichanametla.github.io" target="_blank" rel="noopener noreferrer">Source on GitHub</a>
+
+      <div class="footer-wordmark" aria-hidden="true">
+        <span id="wordmarkFirst">sai pavan</span>
+        <span class="wordmark-accent" id="wordmarkLast">nichanametla</span>
+      </div>
+
+      <div class="footer-bottom">
+        <span id="footerCopyright">© 2026 Sai Pavan Nichanametla.</span>
+        <div class="footer-bottom-links">
+          <a href="#top">Back to top ↑</a>
+          <a id="footerEmail" href="mailto:saipavan301903@gmail.com">saipavan301903@gmail.com</a>
+          <a id="footerRepo" href="https://github.com/saipavannichanametla/saipavannichanametla.github.io" target="_blank" rel="noopener noreferrer">Source on GitHub</a>
+        </div>
       </div>
     </div>
   </footer>
-
-  <!-- ── CONTACT MODAL ───────────────────────────────────────── -->
-  <div class="modal-backdrop" id="contactModal" hidden aria-hidden="true">
-    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle">
-      <div class="modal-head">
-        <div>
-          <span class="card-badge">Get in Touch</span>
-          <h3 id="contactModalTitle" class="modal-title">Start a conversation</h3>
-        </div>
-        <button class="icon-btn" type="button" id="closeContactModal" aria-label="Close contact dialog">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
-        </button>
-      </div>
-
-      <p class="modal-sub">Fill out a quick note—this opens your email app pre-filled or lets you copy the message with one click.</p>
-
-      <form id="contactForm" class="contact-form">
-        <div class="form-row">
-          <label for="senderName">Your Name</label>
-          <input id="senderName" name="name" type="text" placeholder="Alex Rivera" required />
-        </div>
-        <div class="form-row">
-          <label for="senderCompany">Company / Role</label>
-          <input id="senderCompany" name="company" type="text" placeholder="Acme Corp — Senior Software Engineer" />
-        </div>
-        <div class="form-row">
-          <label for="senderMessage">Message</label>
-          <textarea id="senderMessage" name="message" rows="4" placeholder="Hi! I came across your portfolio on LinkedIn and would love to chat about an engineering opportunity..." required></textarea>
-        </div>
-
-        <div class="modal-actions">
-          <button type="submit" class="btn btn-primary">
-            <span>Open Email Draft</span>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="m22 2-7 20-4-9-9-4Z"/></svg>
-          </button>
-          <button type="button" class="btn btn-secondary" id="copyIntroBtn">Copy Message</button>
-        </div>
-      </form>
-
-      <div class="modal-direct">
-        <span>Direct email:</span>
-        <button type="button" class="link-mono" id="modalCopyEmail">saipavan301903@gmail.com</button>
-        <span id="modalPhoneWrap" hidden> · Phone: <a class="link-mono" id="modalPhoneLink" href="tel:+918919000911">+91 8919000911</a></span>
-      </div>
-    </div>
-  </div>
 
   <!-- ── COMMAND PALETTE (⌘K) ────────────────────────────────── -->
   <div class="modal-backdrop" id="cmdModal" hidden aria-hidden="true">
     <div class="cmd-dialog" role="dialog" aria-modal="true" aria-label="Command palette">
       <div class="cmd-input-wrap">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-        <input id="cmdInput" type="text" placeholder="Jump to section, copy email, switch theme..." autocomplete="off" />
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input id="cmdInput" type="text" placeholder="Jump to section, copy email, toggle dark mode..." autocomplete="off" />
         <kbd>ESC</kbd>
       </div>
       <ul class="cmd-list" id="cmdList" role="listbox"></ul>
