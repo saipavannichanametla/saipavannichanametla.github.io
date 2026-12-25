@@ -5,6 +5,7 @@
    ============================================================ */
 
 :root {
+  color-scheme: dark;
   --bg: #07080d;
   --bg-elevated: rgba(15, 18, 29, 0.72);
   --bg-card: rgba(16, 19, 31, 0.62);
@@ -35,6 +36,7 @@
 }
 
 [data-theme="light"] {
+  color-scheme: light;
   --bg: #f6f7fb;
   --bg-elevated: rgba(255, 255, 255, 0.85);
   --bg-card: rgba(255, 255, 255, 0.8);
@@ -1558,6 +1560,8 @@ kbd {
   padding: 8px;
   max-height: 320px;
   overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(129, 140, 248, 0.35) transparent;
 }
 
 .cmd-item {
