@@ -10,14 +10,15 @@
   const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
 
   const ICONS = {
+    database: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>`,
     layers: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>`,
-    search: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>`,
-    sparkles: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></svg>`,
+    search: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>`,
+    shield: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>`,
     github: `<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.79-.25.79-.55v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.42.36.78 1.07.78 2.15v3.19c0 .3.21.66.8.55A11.52 11.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>`,
     linkedin: `<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>`,
+    mail: `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>`,
     phone: `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>`,
-    arrowUpRight: `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>`,
-    file: `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/></svg>`
+    arrowUpRight: `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>`
   };
 
   function escapeHtml(str = "") {
@@ -36,7 +37,7 @@
     el.textContent = msg;
     el.hidden = false;
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => { el.hidden = true; }, 2600);
+    toastTimer = setTimeout(() => { el.hidden = true; }, 2500);
   }
 
   async function copyText(text, successMsg) {
@@ -56,60 +57,79 @@
     }
   }
 
-  // ── Hydrate Content from config.js ──────────────────────────
+  function applyAvatarFallback(imgEl) {
+    if (!imgEl) return;
+    imgEl.src = cfg.avatarUrl || "assets/anime-avatar.jpg";
+    imgEl.addEventListener("error", () => {
+      if (cfg.avatarFallbackUrl && !imgEl.dataset.fallbackApplied) {
+        imgEl.dataset.fallbackApplied = "1";
+        imgEl.src = cfg.avatarFallbackUrl;
+      }
+    });
+  }
+
   function hydrate() {
-    document.title = `${cfg.name} — ${cfg.role} | Portfolio`;
-
-    $("#brandInitials").textContent = cfg.initials || "SP";
+    document.title = `${cfg.name} — ${cfg.role} (.NET · Azure · Databricks)`;
     $("#brandName").textContent = cfg.shortName || cfg.name;
-    $("#footerInitials").textContent = cfg.initials || "SP";
-    $("#footerCopyright").textContent = `© ${new Date().getFullYear()} ${cfg.name}. Built for speed & clarity.`;
-
-    $("#heroEyebrow").textContent = cfg.heroEyebrow || "Open to opportunities";
-    $("#heroHeadlineLine1").textContent = cfg.heroHeadlineLine1 || "Building fast,";
-    $("#heroHeadlineAccent").textContent = cfg.heroHeadlineAccent || "reliable software";
-    $("#heroHeadlineLine2").textContent = cfg.heroHeadlineLine2 || "that scales with purpose.";
-    $("#heroRole").textContent = cfg.role || "Software Engineer";
+    $("#heroEyebrow").textContent = cfg.heroEyebrow || "";
+    $("#heroGreeting").textContent = cfg.heroGreeting || `Hi, I'm ${cfg.shortName},`;
+    $("#heroRoleStroke").textContent = cfg.heroRoleStroke || cfg.role;
+    $("#heroHeadlineHighlight").textContent = cfg.heroHeadlineHighlight || "";
     $("#heroSummary").textContent = cfg.heroSummary || "";
 
-    // Hero social chips
-    const socialItems = [
-      { label: "LinkedIn", href: cfg.linkedinUrl, icon: ICONS.linkedin },
-      { label: "GitHub", href: cfg.githubUrl, icon: ICONS.github }
-    ];
-    if (cfg.phone) {
-      socialItems.push({ label: cfg.phone, href: `tel:${cfg.phone.replace(/\s+/g, "")}`, icon: ICONS.phone, self: true });
-    }
+    applyAvatarFallback($("#heroAvatarImg"));
+    applyAvatarFallback($("#aboutAvatarImg"));
+
+    // Optional resume button
+    const resumeBtn = $("#heroResumeBtn");
     if (cfg.resumeUrl) {
-      socialItems.push({ label: "Resume PDF", href: cfg.resumeUrl, icon: ICONS.file });
+      resumeBtn.href = cfg.resumeUrl;
+      resumeBtn.hidden = false;
     }
-    $("#heroSocials").innerHTML = socialItems
-      .filter((s) => s.href)
+
+    // Left social rail
+    const railItems = [
+      { label: "GitHub", href: cfg.githubUrl, icon: ICONS.github },
+      { label: "LinkedIn", href: cfg.linkedinUrl, icon: ICONS.linkedin },
+      { label: "Email", href: cfg.email ? `mailto:${cfg.email}` : "", icon: ICONS.mail, self: true },
+      { label: "Phone", href: cfg.phone ? `tel:${cfg.phone.replace(/\s+/g, "")}` : "", icon: ICONS.phone, self: true }
+    ].filter((r) => r.href);
+
+    $("#socialRail").innerHTML = railItems
+      .map(
+        (r) =>
+          `<a href="${escapeHtml(r.href)}" aria-label="${escapeHtml(r.label)}" title="${escapeHtml(r.label)}" ${r.self ? "" : 'target="_blank" rel="noopener noreferrer"'}>${r.icon}</a>`
+      )
+      .join("");
+
+    // Hero social chips
+    const socialChips = [
+      { label: "GitHub", href: cfg.githubUrl, icon: ICONS.github },
+      { label: "LinkedIn", href: cfg.linkedinUrl, icon: ICONS.linkedin },
+      { label: cfg.phone, href: cfg.phone ? `tel:${cfg.phone.replace(/\s+/g, "")}` : "", icon: ICONS.phone, self: true }
+    ].filter((s) => s.href);
+    $("#heroSocials").innerHTML = socialChips
       .map(
         (s) =>
           `<a class="social-chip" href="${escapeHtml(s.href)}" ${s.self ? "" : 'target="_blank" rel="noopener noreferrer"'}>${s.icon}<span>${escapeHtml(s.label)}</span>${s.self ? "" : ICONS.arrowUpRight}</a>`
       )
       .join("");
 
-    // About
+    // ID Badge + About
+    $("#idBadgeOrg").textContent = cfg.currentCompanyTag || "ENGINEER";
+    $("#idBadgeName").textContent = cfg.name;
+    $("#idBadgeRole").textContent = cfg.role;
+    $("#idBadgeLocation").textContent = cfg.location;
+    $("#idBadgeCode").textContent = cfg.badgeId || "SP-2026-IN";
+
     $("#aboutTitle").textContent = cfg.aboutTitle || "";
     $("#aboutParagraphs").innerHTML = (cfg.aboutParagraphs || [])
       .map((p) => `<p>${escapeHtml(p)}</p>`)
       .join("");
-    $("#aboutLocation").textContent = cfg.location || "";
-    $("#aboutExp").textContent = cfg.experienceLabel || "";
-
-    // Availability
-    const av = cfg.availability || {};
-    $("#availStatus").textContent = av.status || "Open to Work";
-    $("#availNotice").textContent = av.noticePeriod || "";
-    $("#availBadgeDetail").textContent = av.badgeDetail || "";
-    $("#availWorkMode").textContent = av.workMode || "";
-    $("#targetRoles").innerHTML = (av.targetRoles || [])
-      .map((r) => `<span class="role-pill">${escapeHtml(r)}</span>`)
+    $("#aboutHighlights").innerHTML = (cfg.aboutHighlights || [])
+      .map((h) => `<span class="domain-chip">${escapeHtml(h)}</span>`)
       .join("");
 
-    // Stats (animated on scroll)
     $("#statsGrid").innerHTML = (cfg.stats || [])
       .map(
         (s) => `
@@ -121,82 +141,79 @@
       )
       .join("");
 
-    // Currently Exploring
-    $("#exploreList").innerHTML = (cfg.currentlyExploring || [])
+    // Engineering Principles Pinboard
+    $("#principlesTitle").textContent = cfg.principlesTitle || "";
+    $("#principlesSubtitle").textContent = cfg.principlesSubtitle || "";
+    $("#pinboardGrid").innerHTML = (cfg.principles || [])
       .map(
-        (e) => `
-        <div class="explore-item">
-          <div class="explore-item-title">${escapeHtml(e.title)}</div>
-          <div class="explore-item-tag">${escapeHtml(e.tag)}</div>
-        </div>`
-      )
-      .join("");
-
-    // Quick Links
-    const qLinks = [
-      { label: "LinkedIn", href: cfg.linkedinUrl },
-      { label: "GitHub", href: cfg.githubUrl },
-      { label: "Email Me", href: cfg.email ? `mailto:${cfg.email}` : "" },
-      { label: "Portfolio Repo", href: `${cfg.githubUrl}/saipavannichanametla.github.io` }
-    ];
-    if (cfg.resumeUrl) qLinks.push({ label: "Download Resume", href: cfg.resumeUrl });
-    $("#quickLinks").innerHTML = qLinks
-      .filter((q) => q.href)
-      .map(
-        (q) =>
-          `<a class="quick-link" href="${escapeHtml(q.href)}" ${q.href.startsWith("mailto:") ? "" : 'target="_blank" rel="noopener noreferrer"'}><span>${escapeHtml(q.label)}</span>${ICONS.arrowUpRight}</a>`
-      )
-      .join("");
-
-    // Marquee (duplicated for seamless loop)
-    const skills = cfg.marqueeSkills || [];
-    const marqueeHtml = [...skills, ...skills]
-      .map((s) => `<span class="marquee-chip">${escapeHtml(s)}</span>`)
-      .join("");
-    $("#marqueeTrack").innerHTML = marqueeHtml;
-
-    // Capabilities
-    $("#capabilitiesGrid").innerHTML = (cfg.capabilities || [])
-      .map(
-        (c) => `
-        <article class="bento-card cap-card spotlight reveal">
-          <div class="cap-icon">${ICONS[c.icon] || ICONS.sparkles}</div>
-          <h3>${escapeHtml(c.title)}</h3>
-          <p>${escapeHtml(c.description)}</p>
+        (p) => `
+        <article class="pin-card tone-${escapeHtml(p.tone || "white")}" style="--tilt:${escapeHtml(p.tilt || "0deg")}">
+          <span class="pin-dot" aria-hidden="true"></span>
+          <div class="pin-step">${escapeHtml(p.step)}</div>
+          <h3>${escapeHtml(p.title)}</h3>
+          <p>${escapeHtml(p.description)}</p>
         </article>`
       )
       .join("");
 
-    // Skill groups
-    $("#skillGroups").innerHTML = (cfg.skillGroups || [])
+    // Specializations 2×2
+    $("#specGrid").innerHTML = (cfg.specializations || [])
       .map(
-        (g) => `
-        <div>
-          <div class="skill-group-title">${escapeHtml(g.name)}</div>
-          <div class="tag-cloud">
-            ${(g.items || []).map((item) => `<span class="tech-tag">${escapeHtml(item)}</span>`).join("")}
+        (s) => `
+        <article class="card spec-card reveal">
+          <div class="spec-top">
+            <div class="spec-icon">${ICONS[s.icon] || ICONS.layers}</div>
+            <span class="spec-badge">${escapeHtml(s.badge)}</span>
           </div>
-        </div>`
+          <h3>${escapeHtml(s.title)}</h3>
+          <p>${escapeHtml(s.description)}</p>
+          <div class="spec-foot">${escapeHtml(s.footer)} →</div>
+        </article>`
       )
       .join("");
 
-    // Experience Timeline
-    $("#experienceTimeline").innerHTML = (cfg.experience || [])
+    // Marquee
+    const ms = cfg.marqueeSkills || [];
+    $("#marqueeTrack").innerHTML = [...ms, ...ms]
+      .map((s) => `<span class="marquee-chip">${escapeHtml(s)}</span>`)
+      .join("");
+
+    // Skills 2×2 Progress Cards
+    $("#skillGroups").innerHTML = (cfg.skillGroups || [])
+      .map(
+        (g) => `
+        <article class="card reveal">
+          <div class="skill-card-head">
+            <h3>${escapeHtml(g.name)}</h3>
+            <span class="skill-pct">${Number(g.level) || 85}%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" data-level="${Number(g.level) || 85}"></div>
+          </div>
+          <div class="tag-cloud">
+            ${(g.items || []).map((it) => `<span class="tech-tag">${escapeHtml(it)}</span>`).join("")}
+          </div>
+        </article>`
+      )
+      .join("");
+
+    // Experience
+    $("#experienceList").innerHTML = (cfg.experience || [])
       .map(
         (job) => `
-        <article class="timeline-item bento-card spotlight reveal">
-          <span class="timeline-dot" aria-hidden="true"></span>
-          <div class="timeline-head">
-            <div>
-              <h3 class="timeline-role">${escapeHtml(job.role)}</h3>
-              <div class="timeline-company">${escapeHtml(job.company)} · ${escapeHtml(job.location || "")}</div>
-            </div>
-            <span class="timeline-period">${escapeHtml(job.period)}</span>
+        <article class="exp-card reveal">
+          <div class="exp-head">
+            <span class="exp-period">${escapeHtml(job.period)}</span>
+            <span class="spec-badge">${escapeHtml(job.tag || "ROLE")}</span>
           </div>
-          <p class="timeline-summary">${escapeHtml(job.summary)}</p>
-          <ul class="timeline-bullets">
+          <h3 class="exp-role">${escapeHtml(job.role)}</h3>
+          <div class="exp-company">${escapeHtml(job.company)} · ${escapeHtml(job.location)}</div>
+          <p class="exp-summary">${escapeHtml(job.summary)}</p>
+          <div class="exp-label">Key Deliverables</div>
+          <ul class="exp-bullets">
             ${(job.highlights || []).map((b) => `<li>${escapeHtml(b)}</li>`).join("")}
           </ul>
+          <div class="exp-label">Tech Stack &amp; Tools</div>
           <div class="tag-cloud">
             ${(job.tags || []).map((t) => `<span class="tech-tag">${escapeHtml(t)}</span>`).join("")}
           </div>
@@ -207,8 +224,9 @@
     // Projects + Filters
     renderProjectFilters();
     renderProjects("All");
+    $("#exploreAllReposBtn").href = cfg.githubUrl;
 
-    // Education & Certifications
+    // Education & Highlights
     $("#educationList").innerHTML = (cfg.education || [])
       .map(
         (ed) => `
@@ -222,36 +240,30 @@
 
     $("#certificationList").innerHTML = (cfg.certifications || [])
       .map(
-        (cert) => `
+        (c) => `
         <div class="cred-item">
-          <div class="cred-title">${escapeHtml(cert.title)}</div>
-          <div class="cred-meta">${escapeHtml(cert.issuer)} · ${escapeHtml(cert.year)}</div>
+          <div class="cred-title">${escapeHtml(c.title)}</div>
+          <div class="cred-meta">${escapeHtml(c.issuer)} · ${escapeHtml(c.year)}</div>
         </div>`
       )
       .join("");
 
-    // CTA & Modal email/phone/LinkedIn links
-    const ctaLinkedIn = $("#ctaLinkedIn");
+    // Contact direct pills
+    $("#ctaEmailText").textContent = cfg.email;
+    $("#ctaPhoneText").textContent = cfg.phone;
+    $("#ctaPhoneLink").href = `tel:${(cfg.phone || "").replace(/\s+/g, "")}`;
     if (cfg.linkedinUrl) {
-      ctaLinkedIn.href = cfg.linkedinUrl;
-      ctaLinkedIn.hidden = false;
-    } else {
-      ctaLinkedIn.hidden = true;
+      $("#ctaLinkedIn").href = cfg.linkedinUrl;
+      $("#ctaLinkedIn").hidden = false;
     }
-    if (cfg.email) {
-      $("#modalCopyEmail").textContent = cfg.email;
-      $("#ctaEmailText").textContent = cfg.email;
-    }
-    if (cfg.phone) {
-      const wrap = $("#modalPhoneWrap");
-      const link = $("#modalPhoneLink");
-      wrap.hidden = false;
-      link.textContent = cfg.phone;
-      link.href = `tel:${cfg.phone.replace(/\s+/g, "")}`;
-    }
-    if (cfg.githubUrl) {
-      $("#footerRepo").href = `${cfg.githubUrl}/saipavannichanametla.github.io`;
-    }
+
+    // Footer
+    $("#wordmarkFirst").textContent = cfg.wordmarkFirst || "sai pavan";
+    $("#wordmarkLast").textContent = cfg.wordmarkLast || "nichanametla";
+    $("#footerCopyright").textContent = `© ${new Date().getFullYear()} ${cfg.name}.`;
+    $("#footerEmail").textContent = cfg.email;
+    $("#footerEmail").href = `mailto:${cfg.email}`;
+    $("#footerRepo").href = `${cfg.githubUrl}/saipavannichanametla.github.io`;
   }
 
   function renderProjectFilters() {
@@ -280,53 +292,36 @@
     const list = (cfg.projects || []).filter((p) => category === "All" || p.category === category);
     $("#projectsGrid").innerHTML = list
       .map((p) => {
-        const cleanWords = (p.title || "PR")
-          .replace(/[^a-zA-Z0-9\s]/g, " ")
-          .trim()
-          .split(/\s+/)
-          .filter(Boolean);
-        let initials = "PR";
-        if (cleanWords.length >= 2 && cleanWords[0].length > 1) {
-          initials = (cleanWords[0][0] + cleanWords[1][0]).toUpperCase();
-        } else if (cleanWords.length >= 1) {
-          const caps = cleanWords[0].match(/[A-Z]/g);
-          initials = (caps && caps.length >= 2 ? caps.slice(0, 2).join("") : cleanWords[0].slice(0, 2)).toUpperCase();
-        }
-        // Better monogram for CamelCase titles like "GitDemo (.NET / C#)"
-        if (cleanWords[0] && /^[A-Z][a-z]+[A-Z]/.test(cleanWords[0])) {
-          initials = cleanWords[0].match(/[A-Z]/g).slice(0, 2).join("");
-        }
         const isFeatured = p.featured && category === "All";
         return `
-        <article class="bento-card project-card spotlight ${isFeatured ? "is-featured" : ""}">
-          <div class="project-visual accent-${escapeHtml(p.accent || "indigo")}">
-            <div class="visual-top">
-              <span class="visual-badge">${escapeHtml(p.category)}</span>
-              <span class="visual-badge">${escapeHtml(p.status || "Project")}</span>
-            </div>
-            <div class="visual-glyph">${escapeHtml(initials)}</div>
+        <article class="project-card ${isFeatured ? "is-featured" : ""}">
+          <span class="project-watermark" aria-hidden="true">${escapeHtml(p.num || "")}</span>
+          <div class="project-meta">
+            <span class="project-pill ${isFeatured ? "project-pill-flagship" : ""}">${escapeHtml(p.status || p.category)}</span>
+            <span class="project-pill">${escapeHtml(p.category)}</span>
           </div>
-          <div class="project-body">
-            <h3 class="project-title">${escapeHtml(p.title)}</h3>
-            <p class="project-desc">${escapeHtml(p.description)}</p>
-            <div class="project-highlights">
-              ${(p.highlights || []).map((h) => `<span>✓ ${escapeHtml(h)}</span>`).join("")}
-            </div>
-            <div class="tag-cloud">
-              ${(p.stack || []).map((s) => `<span class="tech-tag">${escapeHtml(s)}</span>`).join("")}
-            </div>
-            <div class="project-links">
-              ${p.liveUrl ? `<a class="btn btn-sm btn-primary" href="${escapeHtml(p.liveUrl)}" target="_blank" rel="noopener noreferrer">Live Demo ${ICONS.arrowUpRight}</a>` : ""}
-              ${p.githubUrl ? `<a class="btn btn-sm btn-secondary" href="${escapeHtml(p.githubUrl)}" target="_blank" rel="noopener noreferrer">${ICONS.github}<span>View Code</span></a>` : ""}
-            </div>
+          <h3 class="project-title">${escapeHtml(p.title)}</h3>
+          <p class="project-desc">${escapeHtml(p.description)}</p>
+          <div class="project-highlights">
+            ${(p.highlights || []).map((h) => `<span>${escapeHtml(h)}</span>`).join("")}
           </div>
+          <div class="tag-cloud">
+            ${(p.stack || []).map((s) => `<span class="tech-tag">${escapeHtml(s)}</span>`).join("")}
+          </div>
+          ${
+            p.githubUrl || p.liveUrl
+              ? `<div class="project-links">
+                  ${p.githubUrl ? `<a class="btn btn-sm btn-outline" href="${escapeHtml(p.githubUrl)}" target="_blank" rel="noopener noreferrer">${ICONS.github}<span>View Code</span></a>` : ""}
+                  ${p.liveUrl ? `<a class="btn btn-sm btn-yellow" href="${escapeHtml(p.liveUrl)}" target="_blank" rel="noopener noreferrer"><span>Live Site</span>${ICONS.arrowUpRight}</a>` : ""}
+                </div>`
+              : ""
+          }
         </article>`;
       })
       .join("");
-    bindSpotlight();
   }
 
-  // ── Live Clock ──────────────────────────────────────────────
+  // Live Clock
   function updateClock() {
     const el = $("#liveClock");
     if (!el) return;
@@ -338,14 +333,13 @@
         minute: "2-digit",
         hour12: true
       }).format(new Date());
-      const tzShort = tz.includes("/") ? tz.split("/")[1].replace(/_/g, " ") : tz;
-      el.textContent = `${time} · ${tzShort}`;
+      el.textContent = `${time} · Bangalore`;
     } catch {
       el.textContent = new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
     }
   }
 
-  // ── Rotating Role Text ──────────────────────────────────────
+  // Rotating Role
   function startRoleRotation() {
     const roles = cfg.rotatingRoles || [];
     const el = $("#rotatingRole");
@@ -358,28 +352,12 @@
         idx = (idx + 1) % roles.length;
         el.textContent = roles[idx];
         el.classList.remove("is-switching");
-      }, 300);
+      }, 280);
     }, 3200);
   }
 
-  // ── Spotlight Pointer Glow ──────────────────────────────────
-  function bindSpotlight() {
-    $$(".spotlight").forEach((card) => {
-      if (card.dataset.spotlightBound) return;
-      card.dataset.spotlightBound = "1";
-      card.addEventListener("pointermove", (e) => {
-        const rect = card.getBoundingClientRect();
-        card.style.setProperty("--mx", `${e.clientX - rect.left}px`);
-        card.style.setProperty("--my", `${e.clientY - rect.top}px`);
-      });
-    });
-  }
-
-  // ── Scroll Reveals & Animated Counters ──────────────────────
+  // Observers (eager reveal + counters + skill bars)
   function setupObservers() {
-    // Make above-the-fold hero elements immediately visible
-    $$(".hero .reveal").forEach((el) => el.classList.add("is-visible"));
-
     const revealObs = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -389,24 +367,24 @@
           }
         });
       },
-      { threshold: 0.06, rootMargin: "0px 0px -24px 0px" }
+      { threshold: 0.04, rootMargin: "0px 0px -10px 0px" }
     );
     $$(".reveal").forEach((el) => revealObs.observe(el));
 
-    // Safety sweep: ensure sections passed via hash jumps or fast scroll never stay hidden
-    const sweepVisible = () => {
+    // Safety sweep guarantees zero permanently hidden sections
+    const sweep = () => {
       $$(".reveal:not(.is-visible)").forEach((el) => {
-        const rect = el.getBoundingClientRect();
-        if (rect.top < window.innerHeight * 1.15) {
+        if (el.getBoundingClientRect().top < window.innerHeight * 1.15) {
           el.classList.add("is-visible");
           revealObs.unobserve(el);
         }
       });
     };
-    window.addEventListener("scroll", sweepVisible, { passive: true });
-    window.addEventListener("hashchange", () => setTimeout(sweepVisible, 250));
-    setTimeout(sweepVisible, 400);
+    window.addEventListener("scroll", sweep, { passive: true });
+    window.addEventListener("hashchange", () => setTimeout(sweep, 220));
+    setTimeout(sweep, 350);
 
+    // Count-up stats
     const statObs = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -415,8 +393,8 @@
           const target = Number(el.dataset.target || 0);
           const decimals = Number(el.dataset.decimals || 0);
           const suffix = el.dataset.suffix || "";
-          const duration = 900;
           const start = performance.now();
+          const duration = 850;
           function tick(now) {
             const p = Math.min((now - start) / duration, 1);
             const eased = 1 - Math.pow(1 - p, 3);
@@ -428,81 +406,67 @@
           statObs.unobserve(el);
         });
       },
-      { threshold: 0.4 }
+      { threshold: 0.2 }
     );
     $$(".stat-num").forEach((el) => statObs.observe(el));
+
+    // Progress bars
+    const barObs = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const fill = entry.target;
+          fill.style.width = `${fill.dataset.level || 85}%`;
+          barObs.unobserve(fill);
+        });
+      },
+      { threshold: 0.2 }
+    );
+    $$(".progress-fill").forEach((el) => barObs.observe(el));
   }
 
-  // ── Scroll Progress & Active Nav Highlight ──────────────────
+  // Scroll Progress + Active Nav Highlight
   function setupScrollUI() {
     const bar = $("#scrollProgressBar");
-    const navLinks = $$(".nav-links a");
-    const sections = navLinks.map((a) => $(a.getAttribute("href"))).filter(Boolean);
+    const links = $$(".nav-links a");
+    const sections = links.map((a) => $(a.getAttribute("href"))).filter(Boolean);
 
     function onScroll() {
-      const scrollTop = window.scrollY;
-      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-      if (bar) bar.style.width = `${docHeight > 0 ? Math.min((scrollTop / docHeight) * 100, 100) : 0}%`;
+      const top = window.scrollY;
+      const height = document.documentElement.scrollHeight - window.innerHeight;
+      if (bar) bar.style.width = `${height > 0 ? Math.min((top / height) * 100, 100) : 0}%`;
 
-      let currentId = "";
-      sections.forEach((sec) => {
-        if (scrollTop >= sec.offsetTop - 180) currentId = sec.id;
+      let current = "";
+      sections.forEach((s) => {
+        if (top >= s.offsetTop - 160) current = s.id;
       });
-      navLinks.forEach((a) => {
-        a.classList.toggle("active", a.getAttribute("href") === `#${currentId}`);
-      });
+      links.forEach((a) => a.classList.toggle("active", a.getAttribute("href") === `#${current}`));
     }
     window.addEventListener("scroll", onScroll, { passive: true });
     onScroll();
   }
 
-  // ── Theme Toggle ────────────────────────────────────────────
+  // Theme Toggle (Light ↔ Dark)
   function toggleTheme() {
     const root = document.documentElement;
     const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
     root.setAttribute("data-theme", next);
+    const meta = $("#themeColorMeta");
+    if (meta) meta.setAttribute("content", next === "dark" ? "#0d0d0b" : "#ffffff");
     try { localStorage.setItem("portfolio-theme", next); } catch {}
     showToast(`Switched to ${next} mode`);
   }
 
-  // ── Contact Modal ───────────────────────────────────────────
-  const contactModal = $("#contactModal");
-  function openContact() {
-    contactModal.hidden = false;
-    contactModal.setAttribute("aria-hidden", "false");
-    $("#mobileDrawer").hidden = true;
-    $("#mobileMenuBtn").setAttribute("aria-expanded", "false");
-    setTimeout(() => $("#senderName").focus(), 40);
-  }
-  function closeContact() {
-    contactModal.hidden = true;
-    contactModal.setAttribute("aria-hidden", "true");
-  }
-
+  // Contact Form & Copy Buttons
   function setupContact() {
-    $$("[data-open-contact]").forEach((btn) => btn.addEventListener("click", openContact));
-    $("#closeContactModal").addEventListener("click", closeContact);
-    contactModal.addEventListener("click", (e) => {
-      if (e.target === contactModal) closeContact();
-    });
-
-    $("#heroCopyEmail").addEventListener("click", () =>
-      copyText(cfg.email, `Copied ${cfg.email}`)
-    );
-    $("#ctaCopyEmail").addEventListener("click", () =>
-      copyText(cfg.email, `Copied ${cfg.email}`)
-    );
-    $("#modalCopyEmail").addEventListener("click", () =>
-      copyText(cfg.email, `Copied ${cfg.email}`)
-    );
-
-    $("#copyIntroBtn").addEventListener("click", () => {
+    $("#heroCopyEmail").addEventListener("click", () => copyText(cfg.email, `Copied ${cfg.email}`));
+    $("#ctaCopyEmail").addEventListener("click", () => copyText(cfg.email, `Copied ${cfg.email}`));
+    $("#contactCopyMsg").addEventListener("click", () => {
       const name = $("#senderName").value.trim() || "Hiring Team";
       const company = $("#senderCompany").value.trim();
-      const msg = $("#senderMessage").value.trim() || "Hi, I'd love to connect about an engineering opportunity!";
+      const msg = $("#senderMessage").value.trim() || "Hi Sai Pavan, I'd love to discuss an engineering opportunity!";
       copyText(`From: ${name}${company ? ` (${company})` : ""}\n\n${msg}`, "Message copied to clipboard");
     });
-
     $("#contactForm").addEventListener("submit", (e) => {
       e.preventDefault();
       const name = $("#senderName").value.trim();
@@ -515,29 +479,30 @@
     });
   }
 
-  // ── Command Palette (⌘K / Ctrl+K) ───────────────────────────
+  // Command Palette (⌘K)
   const cmdModal = $("#cmdModal");
   const cmdInput = $("#cmdInput");
   const cmdList = $("#cmdList");
   let selectedIdx = 0;
+  let filteredCmds = [];
 
   function getCommands() {
     return [
-      { label: "Jump to About", group: "Navigate", run: () => location.hash = "#about" },
-      { label: "Jump to Capabilities & Skills", group: "Navigate", run: () => location.hash = "#skills" },
-      { label: "Jump to Experience", group: "Navigate", run: () => location.hash = "#experience" },
-      { label: "Jump to Featured Projects", group: "Navigate", run: () => location.hash = "#projects" },
-      { label: "Jump to Education", group: "Navigate", run: () => location.hash = "#education" },
-      { label: "Open Contact Modal", group: "Action", run: openContact },
+      { label: "Jump to About & ID Badge", group: "Navigate", run: () => (location.hash = "#about") },
+      { label: "Jump to Engineering Process", group: "Navigate", run: () => (location.hash = "#process") },
+      { label: "Jump to Technical Stack", group: "Navigate", run: () => (location.hash = "#skills") },
+      { label: "Jump to Work Experience", group: "Navigate", run: () => (location.hash = "#experience") },
+      { label: "Jump to Featured Projects", group: "Navigate", run: () => (location.hash = "#projects") },
+      { label: "Jump to Education", group: "Navigate", run: () => (location.hash = "#education") },
+      { label: "Jump to Contact Form", group: "Navigate", run: () => (location.hash = "#contact") },
       { label: `Copy Email (${cfg.email})`, group: "Action", run: () => copyText(cfg.email, `Copied ${cfg.email}`) },
-      { label: "Toggle Light / Dark Theme", group: "Preferences", run: toggleTheme },
+      { label: `Copy Phone (${cfg.phone})`, group: "Action", run: () => copyText(cfg.phone, `Copied ${cfg.phone}`) },
+      { label: "Toggle Light / Dark Mode", group: "Theme", run: toggleTheme },
       ...(cfg.linkedinUrl ? [{ label: "Open LinkedIn Profile", group: "Links", run: () => window.open(cfg.linkedinUrl, "_blank", "noopener") }] : []),
-      { label: "Open GitHub Profile", group: "Links", run: () => window.open(cfg.githubUrl, "_blank", "noopener") },
-      ...(cfg.phone ? [{ label: `Copy Phone (${cfg.phone})`, group: "Action", run: () => copyText(cfg.phone, `Copied ${cfg.phone}`) }] : [])
+      { label: "Open GitHub Profile", group: "Links", run: () => window.open(cfg.githubUrl, "_blank", "noopener") }
     ];
   }
 
-  let filteredCmds = [];
   function renderCommands() {
     const q = cmdInput.value.trim().toLowerCase();
     filteredCmds = getCommands().filter(
@@ -580,13 +545,8 @@
 
   function setupCommandPalette() {
     $("#cmdTrigger").addEventListener("click", openCmd);
-    cmdModal.addEventListener("click", (e) => {
-      if (e.target === cmdModal) closeCmd();
-    });
-    cmdInput.addEventListener("input", () => {
-      selectedIdx = 0;
-      renderCommands();
-    });
+    cmdModal.addEventListener("click", (e) => { if (e.target === cmdModal) closeCmd(); });
+    cmdInput.addEventListener("input", () => { selectedIdx = 0; renderCommands(); });
     cmdInput.addEventListener("keydown", (e) => {
       if (e.key === "ArrowDown") {
         e.preventDefault();
@@ -603,19 +563,17 @@
         cmd.run();
       }
     });
-
     document.addEventListener("keydown", (e) => {
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
         e.preventDefault();
         cmdModal.hidden ? openCmd() : closeCmd();
-      } else if (e.key === "Escape") {
-        if (!cmdModal.hidden) closeCmd();
-        if (!contactModal.hidden) closeContact();
+      } else if (e.key === "Escape" && !cmdModal.hidden) {
+        closeCmd();
       }
     });
   }
 
-  // ── Mobile Drawer ───────────────────────────────────────────
+  // Mobile Menu
   function setupMobileMenu() {
     const btn = $("#mobileMenuBtn");
     const drawer = $("#mobileDrawer");
@@ -632,12 +590,11 @@
     );
   }
 
-  // ── Boot ────────────────────────────────────────────────────
+  // Boot
   hydrate();
   updateClock();
   setInterval(updateClock, 30000);
   startRoleRotation();
-  bindSpotlight();
   setupObservers();
   setupScrollUI();
   $("#themeToggle").addEventListener("click", toggleTheme);
