@@ -240,6 +240,19 @@ window.PORTFOLIO_CONFIG = {
       githubUrl: "https://github.com/saipavannichanametla/GitDemo",
       liveUrl: "",
       status: "GitHub Repo"
+    },
+    {
+      title: "HPTest — Problem Solving",
+      category: "GitHub Labs",
+      featured: false,
+      accent: "indigo",
+      description:
+        "Public repository featuring interview problem-solving code and core algorithmic thinking exercises.",
+      highlights: ["Public repository", "Algorithmic foundations"],
+      stack: ["Problem Solving", "Algorithms", "Git"],
+      githubUrl: "https://github.com/saipavannichanametla/HPTest",
+      liveUrl: "",
+      status: "GitHub Repo"
     }
   ],
 
