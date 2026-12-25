@@ -371,6 +371,10 @@ code {
 }
 
 /* Buttons */
+.btn[hidden] {
+  display: none !important;
+}
+
 .btn {
   display: inline-flex;
   align-items: center;
@@ -1033,8 +1037,8 @@ kbd {
 
 .skill-groups {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
 }
 
 .skill-group-title {
