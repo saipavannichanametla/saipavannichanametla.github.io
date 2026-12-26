@@ -51,9 +51,9 @@ window.PORTFOLIO_CONFIG = {
   // ── Contact & Social Links ──────────────────────────────────
   email: "saipavan301903@gmail.com",
   phone: "+91 8919000911",
-  linkedinUrl: "", // Add your exact LinkedIn profile URL (e.g., "https://www.linkedin.com/in/your-handle/")
+  linkedinUrl: "https://www.linkedin.com/in/nichanametla-sai-pavan-1000b6127/",
   githubUrl: "https://github.com/saipavannichanametla",
-  resumeUrl: "", // Upload assets/resume.pdf and set "assets/resume.pdf" to enable Download Resume
+  resumeUrl: "assets/resume.pdf",
   websiteUrl: "https://saipavannichanametla.github.io",
   metaDescription:
     "Sai Pavan Nichanametla — Software Engineer with 8+ years of experience in C#, .NET Core, Azure, Databricks Data Mesh data products, SQL Server, Elasticsearch, Azure Cognitive Search, and Angular.",
