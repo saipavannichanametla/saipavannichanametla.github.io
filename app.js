@@ -85,6 +85,7 @@
     if (cfg.resumeUrl) {
       resumeBtn.href = cfg.resumeUrl;
       resumeBtn.hidden = false;
+      resumeBtn.setAttribute("download", "Sai-Pavan-Nichanametla-Resume.pdf");
     }
 
     // Left social rail
@@ -499,6 +500,7 @@
       { label: `Copy Phone (${cfg.phone})`, group: "Action", run: () => copyText(cfg.phone, `Copied ${cfg.phone}`) },
       { label: "Toggle Light / Dark Mode", group: "Theme", run: toggleTheme },
       ...(cfg.linkedinUrl ? [{ label: "Open LinkedIn Profile", group: "Links", run: () => window.open(cfg.linkedinUrl, "_blank", "noopener") }] : []),
+      ...(cfg.resumeUrl ? [{ label: "Download Resume (PDF)", group: "Links", run: () => window.open(cfg.resumeUrl, "_blank", "noopener") }] : []),
       { label: "Open GitHub Profile", group: "Links", run: () => window.open(cfg.githubUrl, "_blank", "noopener") }
     ];
   }
